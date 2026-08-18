@@ -1,0 +1,18 @@
+{
+  "name": "mastra-assistan-ui-example",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "bun run --filter '*' --parallel dev",
+    "dev:web": "bun run --filter web dev",
+    "dev:mastra": "bun run --filter mastra-app dev",
+    "build": "bun run --filter '*' build",
+    "lint": "bun run --filter web lint",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
